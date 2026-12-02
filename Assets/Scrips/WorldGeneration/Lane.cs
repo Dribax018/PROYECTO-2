@@ -362,7 +362,7 @@ public class Lane : MonoBehaviour
             {
                 PoolManager.Instance.Release(instance);
                 return false;
-            }.
+            }
             float timeToExit = (logLaneLength - prevCenter) / Mathf.Max(lastLog.speed, 0.01f);
             if (timeToExit > 0.01f)
                 speedLimit = lastLog.speed + (gapNow - config.logMinGapUnits) / timeToExit;
