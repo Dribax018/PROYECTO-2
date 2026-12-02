@@ -21,15 +21,15 @@ MonoBehaviour:
   obstaclePrefabs: []
   minObstacles: 0
   maxObstacles: 4
-  vehiclePrefabs:
-  - {fileID: 661091805037181511, guid: 3f04f2ddac5647f448a51b233b25d3c8, type: 3}
+  vehiclePrefabs: []
   speedRange: {x: 4, y: 7}
   spawnIntervalRange: {x: 1.5, y: 3}
   minGapUnits: 4
   laneSpan: 1
-  logPrefabs: []
-  logSpeedRange: {x: 2, y: 4}
-  logSpawnIntervalRange: {x: 2, y: 3}
-  logMinGapUnits: 5
+  logPrefabs:
+  - {fileID: 661091805037181511, guid: 3f04f2ddac5647f448a51b233b25d3c8, type: 3}
+  logSpeedRange: {x: 1.5, y: 4.5}
+  logGapRange: {x: 2, y: 5}
+  logMinGapUnits: 1.5
   enemyPrefab: {fileID: 0}
   projectileHeight: 0.8
