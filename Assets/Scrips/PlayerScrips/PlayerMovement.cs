@@ -29,7 +29,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Awake()
     {
-        if (colliderJugador == null)colliderJugador = GetComponent<BoxCollider>();
+        if (colliderJugador == null) colliderJugador = GetComponent<BoxCollider>();
 
         sizeOriginal = colliderJugador.size;
         centerOriginal = colliderJugador.center;
@@ -57,7 +57,7 @@ public class PlayerMovement : MonoBehaviour
             float diferencia = sizeOriginal.y - alturaAgachado;
 
             colliderJugador.size = new Vector3(sizeOriginal.x, alturaAgachado, sizeOriginal.z);
-            colliderJugador.center = new Vector3(centerOriginal.x,centerOriginal.y - diferencia / 2f,centerOriginal.z);
+            colliderJugador.center = new Vector3(centerOriginal.x, centerOriginal.y - diferencia / 2f, centerOriginal.z);
         }
         else
         {
@@ -82,7 +82,7 @@ public class PlayerMovement : MonoBehaviour
             direccion = new Vector3(0, 0, Mathf.Sign(input.y));
         }
 
-        if (Physics.Raycast(transform.position, direccion,distancia, obstaculos))
+        if (Physics.Raycast(transform.position, direccion, distancia, obstaculos))
             return;
         StartCoroutine(Mover(direccion));
     }
