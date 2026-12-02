@@ -1445,7 +1445,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8152844188412395649, guid: e009e44207583c54bac70089062e531f, type: 3}
+  m_Sprite: {fileID: -8672368900764461285, guid: 14f10f4c6bf8f3944aca3968053e15ea, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2502,7 +2502,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 5c50ee47690c56b4288a56910acfb40f, type: 3}
+  m_Texture: {fileID: 2800000, guid: e1c1ec6de37617748b88811b7e1e0031, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
