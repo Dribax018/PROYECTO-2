@@ -9,6 +9,7 @@ public class AudioManager : MonoBehaviour
 
     public AudioClip menu_musica;
     public AudioClip game_musica;
+    public static AudioManager Instance;
 
     private void Start()
     {
@@ -26,16 +27,20 @@ public class AudioManager : MonoBehaviour
         }
         else if(scene.name =="MapGeneration")
         {
-            //Game_background.Play();
-            ////Menu_backgroundSource.Stop();
-            AudioSource game_musica = Game_background;
-            game_musica.loop = true;
-            game_musica.Play();
+
         }
     }
-
+        public void StartMusicGame()
+        {
+        //Game_background.Play();
+        ////Menu_backgroundSource.Stop();
+        AudioSource game_musica = Game_background;
+        game_musica.loop = true;
+        game_musica.Play();
+         }
     private void Awake()
     {
+        Instance = this;
         DontDestroyOnLoad(gameObject);
     }
 }

@@ -8,6 +8,7 @@ public class PuntoDeAparicion : MonoBehaviour
     void Start()
     {
         Aparecer();
+
     }
 
     public void Aparecer()
@@ -18,6 +19,9 @@ public class PuntoDeAparicion : MonoBehaviour
         {
             Instantiate(player, puntoAparicion.position, puntoAparicion.rotation);
             aparecido =false;
+            AudioManager.Instance.StartMusicGame();
+            //StartMusicgame();
+            
         }
        
         
