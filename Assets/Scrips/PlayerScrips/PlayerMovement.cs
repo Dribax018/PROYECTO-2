@@ -29,8 +29,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Awake()
     {
-        if (colliderJugador == null)
-            colliderJugador = GetComponent<BoxCollider>();
+        if (colliderJugador == null)colliderJugador = GetComponent<BoxCollider>();
 
         sizeOriginal = colliderJugador.size;
         centerOriginal = colliderJugador.center;
@@ -50,6 +49,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void CambiarAgachado(bool agachar)
     {
+        Debug.Log("Crouch recibido: " + agachar);
         agachado = agachar;
 
         if (agachar)
