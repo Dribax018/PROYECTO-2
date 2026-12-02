@@ -16,12 +16,12 @@ public class AudioManager : MonoBehaviour
             scene.name == "CREDITOS_IINICIAL")
         {
             Menu_backgroundSource.Play();
-            Game_background.Stop();
+            //Game_background.Stop();
         }
         else if(scene.name =="MapGeneration")
         {
             Game_background.Play();
-            Menu_backgroundSource.Stop();
+            //Menu_backgroundSource.Stop();
         }
     }
 
