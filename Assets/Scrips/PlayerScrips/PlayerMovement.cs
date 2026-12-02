@@ -82,8 +82,7 @@ public class PlayerMovement : MonoBehaviour
             direccion = new Vector3(0, 0, Mathf.Sign(input.y));
         }
 
-        if (Physics.Raycast(transform.position, direccion,
-            distancia, obstaculos))
+        if (Physics.Raycast(transform.position, direccion,distancia, obstaculos))
             return;
         StartCoroutine(Mover(direccion));
     }
