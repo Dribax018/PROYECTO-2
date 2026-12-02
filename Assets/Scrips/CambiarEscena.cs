@@ -11,6 +11,7 @@ public class CambiarEscena : MonoBehaviour
 
     private void Awake()
     {
+        // Obtener el componente Button del mismo GameObject
         boton = GetComponent<Button>();
 
         if (boton == null)
@@ -18,6 +19,8 @@ public class CambiarEscena : MonoBehaviour
             Debug.LogError("No se encontró un componente Button en este GameObject.");
             return;
         }
+
+        // Asignar el evento de click
         boton.onClick.AddListener(Cambiar);
     }
 
