@@ -7,6 +7,9 @@ public class AudioManager : MonoBehaviour
     public AudioSource Menu_backgroundSource;
     public AudioSource Game_background;
 
+    public AudioClip menu_musica;
+    public AudioClip game_musica;
+
     private void Start()
     {
         Scene scene = SceneManager.GetActiveScene();
@@ -15,13 +18,19 @@ public class AudioManager : MonoBehaviour
             scene.name == "OPCIONES_IINICIAL" ||
             scene.name == "CREDITOS_IINICIAL")
         {
-            Menu_backgroundSource.Play();
-            //Game_background.Stop();
+            //Menu_backgroundSource.Play();
+            ////Game_background.Stop();
+            AudioSource menu_musica = Menu_backgroundSource;
+            menu_musica.loop = true;
+            menu_musica.Play();
         }
         else if(scene.name =="MapGeneration")
         {
-            Game_background.Play();
-            //Menu_backgroundSource.Stop();
+            //Game_background.Play();
+            ////Menu_backgroundSource.Stop();
+            AudioSource game_musica = Game_background;
+            game_musica.loop = true;
+            game_musica.Play();
         }
     }
 
