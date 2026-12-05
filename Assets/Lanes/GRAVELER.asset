@@ -23,8 +23,8 @@ MonoBehaviour:
   - {fileID: 5843788115477968016, guid: fd921887729d9ec45b91ab27d04b1abe, type: 3}
   - {fileID: 3015836737332697454, guid: 3cd2d60452dcc034280ebcfb4cb81eef, type: 3}
   - {fileID: 3075998097136358183, guid: c835d2bc733195044a2c50bf4a4dec26, type: 3}
-  minObstacles: 4
-  maxObstacles: 15
+  minObstacles: 0
+  maxObstacles: 5
   vehiclePrefabs: []
   speedRange: {x: 4, y: 7}
   spawnIntervalRange: {x: 1.5, y: 3}
@@ -32,7 +32,7 @@ MonoBehaviour:
   laneSpan: 1
   logPrefabs: []
   logSpeedRange: {x: 2, y: 4}
-  logSpawnIntervalRange: {x: 2, y: 3}
+  logGapRange: {x: 2, y: 6}
   logMinGapUnits: 5
   enemyPrefab: {fileID: 0}
   projectileHeight: 0.8

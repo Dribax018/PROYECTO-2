@@ -25,13 +25,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3534424116419557668}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0.76899993, y: 0, z: -0.9084002}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 173243256335360253}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!65 &4643967541218791741
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -51,8 +51,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.63968, y: 2.0278146, z: 1}
-  m_Center: {x: -0.81983995, y: 0.5139073, z: 0}
+  m_Size: {x: 2.3877401, y: 1.9150887, z: 0.71917963}
+  m_Center: {x: -0.69386995, y: 0.5702703, z: 0.019371003}
 --- !u!1001 &427211599215101718
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75,7 +75,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071068
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalRotation.x
@@ -83,7 +83,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7071068
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalRotation.z
@@ -95,7 +95,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -119,7 +119,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.417
+      value: -2.175
       objectReference: {fileID: 0}
     - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalPosition.y
@@ -127,7 +127,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.3266
+      value: -1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: 2c408ac03aa46774da1ea616ecc920cf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -178,8 +194,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.5513952, y: 0.6852274, z: 1}
-  m_Center: {x: -0.7756978, y: -0.1573863, z: 0}
+  m_Size: {x: 0.69232655, y: 0.66266155, z: 2.469654}
+  m_Center: {x: -0.7486961, y: -0.004671097, z: -0.24834633}
 --- !u!54 &5053622931907831167
 Rigidbody:
   m_ObjectHideFlags: 0

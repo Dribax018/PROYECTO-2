@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LaneConfig
   type: 4
   lanePrefab: {fileID: -1834052280097807161, guid: 7e86dcccf03f9fb48bacd4f4eb29cb17, type: 3}
-  weight: 0.5
+  weight: 0.25
   minRow: 5
   minConsecutive: 4
-  maxConsecutive: 8
+  maxConsecutive: 5
   obstaclePrefabs: []
   minObstacles: 0
   maxObstacles: 4
@@ -29,7 +29,7 @@ MonoBehaviour:
   laneSpan: 1
   logPrefabs: []
   logSpeedRange: {x: 2, y: 4}
-  logSpawnIntervalRange: {x: 2, y: 3}
+  logGapRange: {x: 2, y: 6}
   logMinGapUnits: 5
   enemyPrefab: {fileID: 0}
   projectileHeight: 0.8

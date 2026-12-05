@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.882467
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 26.098711
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 127.0978
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
       propertyPath: m_LocalRotation.w
@@ -66,43 +66,16 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 5283244684786608608}
+      addedObject: {fileID: 5035880434180773302}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 5035880434180773302}
+      addedObject: {fileID: -298918511174535747}
   m_SourcePrefab: {fileID: 100100000, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
 --- !u!1 &3015836737332697454 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e27a492fbdccfa74c9f179931073c038, type: 3}
   m_PrefabInstance: {fileID: 2673746580552868927}
   m_PrefabAsset: {fileID: 0}
---- !u!54 &5283244684786608608
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3015836737332697454}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 1
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!65 &5035880434180773302
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -124,3 +97,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-298918511174535747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3015836737332697454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbe12757b5336d64cab53687fb514258, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lane
+  leftPoint: {fileID: 0}
+  rightPoint: {fileID: 0}

@@ -62,6 +62,73 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8809620846194200466}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!1 &5993623315792176865
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 72458572261744652}
+  - component: {fileID: 1648756861487016696}
+  - component: {fileID: 6156558400386465421}
+  m_Layer: 0
+  m_Name: WaterKillZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &72458572261744652
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5993623315792176865}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8809620846194200466}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1648756861487016696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5993623315792176865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efd74c6a242bc8e4f9429c27d3554ca7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterKillZone
+  graceTime: 0.3
+--- !u!65 &6156558400386465421
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5993623315792176865}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 20.971062, y: 0.49013743, z: 1}
+  m_Center: {x: 0.0037441254, y: -0.25493115, z: 0}
 --- !u!1 &8814104989909603709
 GameObject:
   m_ObjectHideFlags: 0
@@ -72,7 +139,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8809620846194200466}
   - component: {fileID: -1834052280097807161}
-  - component: {fileID: 6118723179044679118}
   m_Layer: 3
   m_Name: AGUA
   m_TagString: Untagged
@@ -116,6 +182,7 @@ Transform:
   - {fileID: 8275848892352472443}
   - {fileID: 7598759329113699809}
   - {fileID: 8858069489843308043}
+  - {fileID: 72458572261744652}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &-1834052280097807161
@@ -132,27 +199,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lane
   leftPoint: {fileID: 8858069489843308043}
   rightPoint: {fileID: 7598759329113699809}
---- !u!65 &6118723179044679118
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8814104989909603709}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 21, y: 0.43348944, z: 1.0058354}
-  m_Center: {x: 0, y: -0.35518575, z: 0}
 --- !u!1001 &395750481591685470
 PrefabInstance:
   m_ObjectHideFlags: 0
