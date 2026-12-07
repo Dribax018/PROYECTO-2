@@ -42,7 +42,6 @@
 //}
 
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class AudioManager : MonoBehaviour
 {
@@ -58,7 +57,6 @@ public class AudioManager : MonoBehaviour
 
     private void Awake()
     {
-        // Comprobar si ya existe una instancia
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
@@ -66,70 +64,30 @@ public class AudioManager : MonoBehaviour
         }
 
         Instance = this;
-
-        // Mantener el AudioManager entre escenas
         DontDestroyOnLoad(gameObject);
     }
 
-    private void Start()
-    {
-        SceneManager.sceneLoaded += OnSceneLoaded;
-
-        ComprobarMusica();
-    }
-
-    private void OnDestroy()
-    {
-        if (Instance == this)
-        {
-            SceneManager.sceneLoaded -= OnSceneLoaded;
-            Instance = null;
-        }
-    }
-
-    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    {
-        ComprobarMusica();
-    }
-
-    private void ComprobarMusica()
-    {
-        string escena = SceneManager.GetActiveScene().name;
-
-        if (escena == "MENU_IINICIAL" ||
-            escena == "OPCIONES_IINICIAL" ||
-            escena == "CREDITOS_IINICIAL")
-        {
-            StartMusicMenu();
-        }
-    }
-
+    // Música del menú
     public void StartMusicMenu()
     {
-        if (Game_background.isPlaying)
-            Game_background.Stop();
+        Game_background.Stop();
 
-        if (!Menu_backgroundSource.isPlaying)
-        {
-            Menu_backgroundSource.clip = menu_musica;
-            Menu_backgroundSource.loop = true;
-            Menu_backgroundSource.Play();
-        }
+        Menu_backgroundSource.clip = menu_musica;
+        Menu_backgroundSource.loop = true;
+        Menu_backgroundSource.Play();
     }
 
+    // Música del juego
     public void StartMusicGame()
     {
-        if (Menu_backgroundSource.isPlaying)
-            Menu_backgroundSource.Stop();
+        Menu_backgroundSource.Stop();
 
-        if (!Game_background.isPlaying)
-        {
-            Game_background.clip = game_musica;
-            Game_background.loop = true;
-            Game_background.Play();
-        }
+        Game_background.clip = game_musica;
+        Game_background.loop = true;
+        Game_background.Play();
     }
 
+    // Parar toda la música
     public void StopMusic()
     {
         Menu_backgroundSource.Stop();

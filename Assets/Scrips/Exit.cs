@@ -5,7 +5,7 @@ public class Exit : MonoBehaviour
     public GameObject popup_Salir;
     void Start()
     {
-        
+        AudioManager.Instance.StartMusicMenu();
     }
     public void ShowPopUpSalir()
     {
