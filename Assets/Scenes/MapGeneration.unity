@@ -2146,6 +2146,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 0682f1f7378a10c42bc2d77b69eccf0e, type: 2}
   - {fileID: 11400000, guid: f05a6e8d625097a4a8e275139d1e8cc5, type: 2}
   - {fileID: 11400000, guid: faad945abe0137c4f9f4ad8f28eca550, type: 2}
+  - {fileID: 11400000, guid: 146e5bc8bc8f6914e8156abd864eb7cc, type: 2}
+  - {fileID: 11400000, guid: b12bd73eb84746b4fae1fa1728b548a6, type: 2}
   safeStartRows: 15
   rowsToMaxDifficulty: 300
   maxSpeedMultiplier: 2

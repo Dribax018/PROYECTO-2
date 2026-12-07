@@ -17,7 +17,7 @@ MonoBehaviour:
   weight: 0.25
   minRow: 5
   minConsecutive: 4
-  maxConsecutive: 5
+  maxConsecutive: 10
   obstaclePrefabs: []
   minObstacles: 0
   maxObstacles: 4

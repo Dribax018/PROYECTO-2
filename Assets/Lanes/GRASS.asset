@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LaneConfig
   type: 0
   lanePrefab: {fileID: 4707264994361559602, guid: 1aa9311fb43a9b641b4c9a913b36fc06, type: 3}
-  weight: 8
+  weight: 1
   minRow: 2
   minConsecutive: 1
   maxConsecutive: 6
@@ -26,3 +26,9 @@ MonoBehaviour:
   spawnIntervalRange: {x: 1.5, y: 3}
   minGapUnits: 4
   laneSpan: 1
+  logPrefabs: []
+  logSpeedRange: {x: 1.5, y: 4.5}
+  logGapRange: {x: 2, y: 6}
+  logMinGapUnits: 1
+  enemyPrefab: {fileID: 0}
+  projectileHeight: 0.8

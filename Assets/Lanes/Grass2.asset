@@ -14,15 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LaneConfig
   type: 0
   lanePrefab: {fileID: 4707264994361559602, guid: 1aa9311fb43a9b641b4c9a913b36fc06, type: 3}
-  weight: 8
+  weight: 0.45
   minRow: 2
   minConsecutive: 1
-  maxConsecutive: 6
+  maxConsecutive: 10
   obstaclePrefabs:
-  - {fileID: 4462548731216292295, guid: b7a4e4d16f1598f42be3266c4bc4b983, type: 3}
+  - {fileID: 8165667917539895516, guid: 0273029ce41b7a24c98b53b5b641dae7, type: 3}
+  - {fileID: 7645163448969848018, guid: b2ef7766e4f157a4bae49acbe06782b2, type: 3}
   - {fileID: 5843788115477968016, guid: fd921887729d9ec45b91ab27d04b1abe, type: 3}
-  - {fileID: 3015836737332697454, guid: 3cd2d60452dcc034280ebcfb4cb81eef, type: 3}
-  - {fileID: 3075998097136358183, guid: c835d2bc733195044a2c50bf4a4dec26, type: 3}
+  - {fileID: 513184700923839339, guid: a4f5d1624f2cc3042ae6dfac301fb910, type: 3}
   minObstacles: 0
   maxObstacles: 4
   vehiclePrefabs: []
