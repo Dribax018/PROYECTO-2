@@ -22,8 +22,8 @@ MonoBehaviour:
   - {fileID: 513184700923839339, guid: a4f5d1624f2cc3042ae6dfac301fb910, type: 3}
   - {fileID: 8165667917539895516, guid: 0273029ce41b7a24c98b53b5b641dae7, type: 3}
   - {fileID: 5387319284373147982, guid: a898769f23ce837469ea605fbc980c34, type: 3}
-  minObstacles: 0
-  maxObstacles: 5
+  minObstacles: 3
+  maxObstacles: 10
   vehiclePrefabs: []
   speedRange: {x: 4, y: 7}
   spawnIntervalRange: {x: 1.5, y: 3}

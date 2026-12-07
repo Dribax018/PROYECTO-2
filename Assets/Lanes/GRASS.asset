@@ -22,7 +22,7 @@ MonoBehaviour:
   minObstacles: 0
   maxObstacles: 4
   vehiclePrefabs: []
-  speedRange: {x: 4, y: 7}
+  speedRange: {x: 5, y: 8}
   spawnIntervalRange: {x: 1.5, y: 3}
   minGapUnits: 4
   laneSpan: 1

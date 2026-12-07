@@ -16,11 +16,11 @@ MonoBehaviour:
   lanePrefab: {fileID: -1834052280097807161, guid: c534a22b869281a47a1e37b62c3ecb38, type: 3}
   weight: 0.25
   minRow: 0
-  minConsecutive: 1
+  minConsecutive: 2
   maxConsecutive: 20
   obstaclePrefabs:
   - {fileID: 7645163448969848018, guid: b2ef7766e4f157a4bae49acbe06782b2, type: 3}
-  minObstacles: 8
+  minObstacles: 3
   maxObstacles: 8
   vehiclePrefabs: []
   speedRange: {x: 4, y: 7}

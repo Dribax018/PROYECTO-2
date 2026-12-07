@@ -10,7 +10,7 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private float smoothTime = 0.25f;
     [SerializeField] private bool followSideways = true;
     [Header("Avance infinito")]
-    [SerializeField] private float forwardSpeed= 5f;
+    [SerializeField] private float forwardSpeed = 5f;
 
     private Vector3 focusPoint;
     private Vector3 velocity;

@@ -414,9 +414,9 @@ MonoBehaviour:
   pitch: 35
   yaw: -45
   distance: 20
-  smoothTime: 0.25
+  smoothTime: 1
   followSideways: 1
-  forwardSpeed: 2.5
+  forwardSpeed: 2
 --- !u!114 &258916934
 MonoBehaviour:
   m_ObjectHideFlags: 0

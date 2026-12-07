@@ -23,8 +23,8 @@ MonoBehaviour:
   maxObstacles: 4
   vehiclePrefabs: []
   speedRange: {x: 4, y: 7}
-  spawnIntervalRange: {x: 1.5, y: 3}
-  minGapUnits: 4
+  spawnIntervalRange: {x: 1, y: 3}
+  minGapUnits: 3
   laneSpan: 1
   logPrefabs:
   - {fileID: 8648613278618606514, guid: cd3a1f62cb41cac4683968936466fce3, type: 3}

@@ -87,11 +87,6 @@ public class Lane : MonoBehaviour
 
     private void SpawnObstacles(int safeColumn, int nextSafeColumn)
     {
-        if (config.obstaclePrefabs == null || config.obstaclePrefabs.Length == 0)
-        {
-            Debug.LogWarning($"LaneConfig '{config.name}' no tiene obstaclePrefabs.", this);
-            return;
-        }
 
         List<int> columns = new List<int>();
         for (int c = -columnsEachSide; c <= columnsEachSide; c++)
