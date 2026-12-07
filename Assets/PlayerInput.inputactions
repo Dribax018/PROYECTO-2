@@ -17,10 +17,10 @@
                     "priority": 0
                 },
                 {
-                    "name": "agachado",
-                    "type": "Value",
+                    "name": "crouch",
+                    "type": "Button",
                     "id": "f82b299d-d9e7-4b6d-b0ad-d6d537591631",
-                    "expectedControlType": "Vector2",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true,
@@ -86,11 +86,11 @@
                 {
                     "name": "",
                     "id": "519ff36a-4e29-44d8-b308-f651e26d162f",
-                    "path": "",
+                    "path": "<Keyboard>/leftCtrl",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "agachado",
+                    "action": "crouch",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

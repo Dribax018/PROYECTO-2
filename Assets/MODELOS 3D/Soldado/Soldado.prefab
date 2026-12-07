@@ -118,6 +118,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 4908803431866149153}
   m_SourcePrefab: {fileID: 100100000, guid: 80764a3ea12655c4e875b7f84db72e9b, type: 3}
+--- !u!4 &323027115811516451 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1151388028547126963, guid: 80764a3ea12655c4e875b7f84db72e9b, type: 3}
+  m_PrefabInstance: {fileID: 828963857517242000}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &522553816340421569 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 80764a3ea12655c4e875b7f84db72e9b, type: 3}
@@ -233,8 +238,10 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   puntos: 0
-  colliderJugador: {fileID: 0}
-  alturaAgachado: 0.5
+  colliderJugador: {fileID: 6532719883618908911}
+  alturaAgachado: 1
+  modeloSoldado: {fileID: 323027115811516451}
+  escalaAgachado: 0.5
 --- !u!114 &7725371716142176908
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -260,3 +267,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
   cameraFollow: {fileID: 0}
+  maxX: 12

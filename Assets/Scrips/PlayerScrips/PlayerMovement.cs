@@ -1,4 +1,5 @@
 
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -18,10 +19,14 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Agacharse")]
     [SerializeField] private BoxCollider colliderJugador;
-    [SerializeField] private float alturaAgachado = 0.5f;
+    [SerializeField] private float alturaAgachado = 1f;
+    [SerializeField] private Transform modeloSoldado;
+    [SerializeField] private float escalaAgachado = 0.5f;
 
+    private Vector3 escalaOriginal;
     private Vector3 sizeOriginal;
     private Vector3 centerOriginal;
+
     private bool agachado;
     private List<Vector2Int> pos = new List<Vector2Int>();
 
@@ -33,6 +38,8 @@ public class PlayerMovement : MonoBehaviour
 
         sizeOriginal = colliderJugador.size;
         centerOriginal = colliderJugador.center;
+
+        if (modeloSoldado != null) escalaOriginal = modeloSoldado.localScale;
     }
 
     private void OnEnable()
@@ -49,27 +56,33 @@ public class PlayerMovement : MonoBehaviour
 
     private void CambiarAgachado(bool agachar)
     {
-        Debug.Log("Crouch recibido: " + agachar);
         agachado = agachar;
 
-        if (agachar)
+        if (agachado)
         {
             float diferencia = sizeOriginal.y - alturaAgachado;
 
-            colliderJugador.size = new Vector3(sizeOriginal.x, alturaAgachado, sizeOriginal.z);
+            colliderJugador.size = new Vector3(sizeOriginal.x, alturaAgachado,sizeOriginal.z);
+
             colliderJugador.center = new Vector3(centerOriginal.x, centerOriginal.y - diferencia / 2f, centerOriginal.z);
+
+            if (modeloSoldado != null)
+            {
+                modeloSoldado.localScale = new Vector3(escalaOriginal.x, escalaOriginal.y * escalaAgachado, escalaOriginal.z);
+            }
         }
         else
         {
             colliderJugador.size = sizeOriginal;
             colliderJugador.center = centerOriginal;
+
+            if (modeloSoldado != null) modeloSoldado.localScale = escalaOriginal;
         }
     }
 
     private void MoverJugador(Vector2 input)
     {
-        if (moviendose)
-            return;
+        if (moviendose || input == Vector2.zero) return;
 
         Vector3 direccion;
 
@@ -79,11 +92,11 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            direccion = new Vector3(0, 0, Mathf.Sign(input.y));
+            direccion = new Vector3(0, 0, Mathf.Sign(input.y) );
         }
 
-        if (Physics.Raycast(transform.position, direccion, distancia, obstaculos))
-            return;
+        if (Physics.Raycast(transform.position, direccion, distancia, obstaculos)) return;
+
         StartCoroutine(Mover(direccion));
     }
 
@@ -93,6 +106,7 @@ public class PlayerMovement : MonoBehaviour
 
         Vector3 inicio = transform.position;
         Vector3 final = inicio + direccion * distancia;
+
         transform.rotation = Quaternion.LookRotation(direccion);
 
         float tiempo = 0;
@@ -100,12 +114,15 @@ public class PlayerMovement : MonoBehaviour
         while (tiempo < duracion)
         {
             tiempo += Time.deltaTime;
-            float porcentaje = tiempo / duracion;
 
-            Vector3 posicion = Vector3.Lerp(
-                inicio, final, porcentaje);
+            float porcentaje = Mathf.Clamp01(tiempo / duracion);
 
-            posicion.y += Mathf.Sin(porcentaje * Mathf.PI) * salto;
+            Vector3 posicion = Vector3.Lerp(inicio, final, porcentaje);
+
+            if (!agachado)
+            {
+                posicion.y += Mathf.Sin(porcentaje * Mathf.PI) * salto;
+            }
 
             transform.position = posicion;
 
@@ -116,3 +133,4 @@ public class PlayerMovement : MonoBehaviour
         moviendose = false;
     }
 }
+
