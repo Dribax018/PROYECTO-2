@@ -4,6 +4,7 @@ using UnityEngine;
 public class WaterKillZone : MonoBehaviour
 {
     [SerializeField] private float graceTime = 0.3f;
+    public float GraceTime => graceTime;
 
     private float timeInWater;
     private BoxCollider zonaAgua;

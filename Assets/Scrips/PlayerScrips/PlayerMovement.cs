@@ -62,7 +62,7 @@ public class PlayerMovement : MonoBehaviour
         {
             float diferencia = sizeOriginal.y - alturaAgachado;
 
-            colliderJugador.size = new Vector3(sizeOriginal.x, alturaAgachado,sizeOriginal.z);
+            colliderJugador.size = new Vector3(sizeOriginal.x, alturaAgachado, sizeOriginal.z);
 
             colliderJugador.center = new Vector3(centerOriginal.x, centerOriginal.y - diferencia / 2f, centerOriginal.z);
 
@@ -92,7 +92,7 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            direccion = new Vector3(0, 0, Mathf.Sign(input.y) );
+            direccion = new Vector3(0, 0, Mathf.Sign(input.y));
         }
 
         if (Physics.Raycast(transform.position, direccion, distancia, obstaculos)) return;
@@ -130,7 +130,56 @@ public class PlayerMovement : MonoBehaviour
         }
 
         transform.position = final;
+
+        WaterKillZone agua = BuscarAgua();
+
+        if (agua != null)
+        {
+            // Dar tiempo a detectar el tronco
+            yield return new WaitForFixedUpdate();
+
+            PlayerDeath death = GetComponent<PlayerDeath>();
+            float tiempoAgua = 0f;
+
+            while (!EstaSobreTronco() &&
+                   tiempoAgua < agua.GraceTime &&
+                   !death.IsDead)
+            {
+                tiempoAgua += Time.deltaTime;
+                yield return null;
+            }
+
+            if (!EstaSobreTronco() && !death.IsDead)
+            {
+                death.Die();
+            }
+
+            if (death.IsDead) yield break;
+        }
+
         moviendose = false;
     }
-}
 
+    private bool EstaSobreTronco()
+    {
+        return transform.parent != null && transform.parent.GetComponent<LogPlatform>() != null;
+
+    }
+
+
+    private WaterKillZone BuscarAgua()
+    {
+        Collider[] colliders = Physics.OverlapBox(transform.position, new Vector3(0.02f, 3f, 0.02f), Quaternion.identity, ~0, QueryTriggerInteraction.Collide);
+
+
+
+        foreach (Collider col in colliders)
+        {
+            WaterKillZone agua = col.GetComponent<WaterKillZone>();
+
+            if (agua != null) return agua;
+        }
+
+        return null;
+    }
+}
