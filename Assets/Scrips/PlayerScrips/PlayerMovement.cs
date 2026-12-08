@@ -103,7 +103,7 @@ public class PlayerMovement : MonoBehaviour
     private IEnumerator Mover(Vector3 direccion)
     {
         moviendose = true;
-
+        SoundManager.PlaySound(SoundType.pisadas);
         Vector3 inicio = transform.position;
         Vector3 final = inicio + direccion * distancia;
 
