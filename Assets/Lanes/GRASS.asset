@@ -18,7 +18,8 @@ MonoBehaviour:
   minRow: 2
   minConsecutive: 1
   maxConsecutive: 6
-  obstaclePrefabs: []
+  obstaclePrefabs:
+  - {fileID: 1502378456048452294, guid: be8937cbe7274314b9ef0388a125cfd6, type: 3}
   minObstacles: 0
   maxObstacles: 4
   vehiclePrefabs: []

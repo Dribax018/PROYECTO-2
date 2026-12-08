@@ -85,9 +85,50 @@ public class Lane : MonoBehaviour
     }
 
 
+    //private void SpawnObstacles(int safeColumn, int nextSafeColumn)
+    //{
+
+    //    List<int> columns = new List<int>();
+    //    for (int c = -columnsEachSide; c <= columnsEachSide; c++)
+    //    {
+    //        if (c != safeColumn && c != nextSafeColumn) columns.Add(c);
+    //    }
+
+    //    int min = Mathf.Max(0, config.minObstacles);
+    //    int max = Mathf.Max(min, config.maxObstacles);
+    //    int count = Mathf.Min(Random.Range(min, max + 1), columns.Count);
+
+    //    //if (count == 0)
+    //    //{
+    //    //    Debug.LogWarning(
+    //    //        $"Fila {Row} ('{config.name}'): 0 obstáculos " +
+    //    //        $"(min={min}, max={max}, columnasLibres={columns.Count}, columnsEachSide={columnsEachSide}).", this);
+    //    //    return;
+    //    //}
+
+    //    for (int i = columns.Count - 1; i > 0; i--)
+    //    {
+    //        int j = Random.Range(0, i + 1);
+    //        (columns[i], columns[j]) = (columns[j], columns[i]);
+    //    }
+
+    //    for (int i = 0; i < count; i++)
+    //    {
+    //        GameObject prefab = config.obstaclePrefabs[Random.Range(0, config.obstaclePrefabs.Length)];
+
+    //        if (prefab == null)
+    //        {
+    //            Debug.LogWarning($"LaneConfig '{config.name}' tiene un obstaclePrefab vacío (None).", this);
+    //            continue;
+    //        }
+
+    //        GameObject obstacle = Instantiate(prefab, transform);
+    //        Vector3 local = obstacle.transform.localPosition;
+    //        obstacle.transform.localPosition = new Vector3(columns[i] * tileSize, local.y, 0f);
+    //    }
+    //}
     private void SpawnObstacles(int safeColumn, int nextSafeColumn)
     {
-
         List<int> columns = new List<int>();
         for (int c = -columnsEachSide; c <= columnsEachSide; c++)
         {
@@ -98,11 +139,12 @@ public class Lane : MonoBehaviour
         int max = Mathf.Max(min, config.maxObstacles);
         int count = Mathf.Min(Random.Range(min, max + 1), columns.Count);
 
-        if (count == 0)
+        if (count == 0) return;
+
+        if (config.obstaclePrefabs == null || config.obstaclePrefabs.Length == 0)
         {
             Debug.LogWarning(
-                $"Fila {Row} ('{config.name}'): 0 obstáculos " +
-                $"(min={min}, max={max}, columnasLibres={columns.Count}, columnsEachSide={columnsEachSide}).", this);
+                $"LaneConfig '{config.name}' pide {count} obstáculos pero Obstacle Prefabs está vacío.", config);
             return;
         }
 
