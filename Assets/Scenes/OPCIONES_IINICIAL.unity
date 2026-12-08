@@ -610,7 +610,7 @@ GameObject:
   - component: {fileID: 1210841311}
   - component: {fileID: 1210841314}
   m_Layer: 5
-  m_Name: Boton ajustes
+  m_Name: Boton controles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1248,7 +1248,7 @@ GameObject:
   - component: {fileID: 1470302741}
   - component: {fileID: 1470302744}
   m_Layer: 5
-  m_Name: creditos
+  m_Name: Sonido
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
