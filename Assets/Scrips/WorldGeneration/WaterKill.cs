@@ -53,6 +53,7 @@ public class WaterKillZone : MonoBehaviour
 
         if (timeInWater >= graceTime)
         {
+            SoundManager.PlaySound(SoundType.agua);
             death.Die();
         }
     }

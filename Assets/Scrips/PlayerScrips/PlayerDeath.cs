@@ -60,5 +60,6 @@ public class PlayerDeath : MonoBehaviour
         OnDied?.Invoke();
 
         if (GameSession.Instance != null) GameSession.Instance.GameOver();
+        SoundManager.PlaySound(SoundType.muerte);
     }
 }
