@@ -51,7 +51,7 @@ public class LaneGenerator : MonoBehaviour
             enabled = false;
             return;
         }
-
+        AudioManager.Instance.StartMusicGame();
         for (int row = -rowsBehind; row <= rowsAhead; row++)
         {
             SpawnLane(row);

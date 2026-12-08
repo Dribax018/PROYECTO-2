@@ -19,9 +19,8 @@ public class PuntoDeAparicion : MonoBehaviour
         {
             Instantiate(player, puntoAparicion.position, puntoAparicion.rotation);
             aparecido =false;
-            //AudioManager.Instance.StartMusicGame();
             //StartMusicgame();
-            
+
         }
        
         
