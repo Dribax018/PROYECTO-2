@@ -45,6 +45,7 @@ public class LaneGenerator : MonoBehaviour
 
     private void Start()
     {
+        AudioManager.Instance.StartMusicGame();
         if (player == null || safeConfig == null || laneConfigs == null || laneConfigs.Length == 0)
         {
             Debug.LogError("LaneGenerator: falta asignar player, safeConfig o laneConfigs.");
