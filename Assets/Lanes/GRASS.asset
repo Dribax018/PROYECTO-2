@@ -19,9 +19,10 @@ MonoBehaviour:
   minConsecutive: 1
   maxConsecutive: 6
   obstaclePrefabs:
-  - {fileID: 1502378456048452294, guid: be8937cbe7274314b9ef0388a125cfd6, type: 3}
-  minObstacles: 0
-  maxObstacles: 4
+  - {fileID: 8280566954647095082, guid: cba533e1f3d0b4640ae1ce59b0c0b5bc, type: 3}
+  - {fileID: 4462548731216292295, guid: b7a4e4d16f1598f42be3266c4bc4b983, type: 3}
+  minObstacles: 2
+  maxObstacles: 6
   vehiclePrefabs: []
   speedRange: {x: 5, y: 8}
   spawnIntervalRange: {x: 1.5, y: 3}
