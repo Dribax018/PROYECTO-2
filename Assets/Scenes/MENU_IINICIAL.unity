@@ -2419,8 +2419,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
   soundList:
-  - {fileID: 8300000, guid: 927d5f1b72779bb4eb7414c12bb37efc, type: 3}
-  - {fileID: 8300000, guid: a0561a213eca8c945aab0bc06611981f, type: 3}
+  - {fileID: 8300000, guid: 97601ae90511e4e4589250288dcc7209, type: 3}
+  - {fileID: 8300000, guid: 825341fcdb43dfa4bbe9c394ac4aa1d3, type: 3}
   - {fileID: 8300000, guid: 2e9c75ce5b788114db3934e26040850e, type: 3}
   - {fileID: 8300000, guid: 647cf66f1e9c08e4e85f551ea7903d7a, type: 3}
 --- !u!82 &1953975767
