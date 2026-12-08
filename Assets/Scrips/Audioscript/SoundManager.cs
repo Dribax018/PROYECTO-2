@@ -27,6 +27,8 @@ public class SoundManager : MonoBehaviour
         instance = this;
         audioSource = GetComponent<AudioSource>();
 
+        audioSource.volume = PlayerPrefs.GetFloat("VolumenEfectos", 1f);
+
         DontDestroyOnLoad(gameObject);
     }
 
@@ -43,4 +45,12 @@ public class SoundManager : MonoBehaviour
 
         instance.audioSource.PlayOneShot(instance.soundList[indice], volume);
     }
+
+    public static void CambiarVolumen(float volumen)
+{
+    if (instance != null && instance.audioSource != null)
+    {
+        instance.audioSource.volume = volumen;
+    }
+}
 }

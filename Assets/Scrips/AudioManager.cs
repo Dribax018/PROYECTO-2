@@ -68,6 +68,13 @@ public class AudioManager : MonoBehaviour
     }
 
     Instance = this;
+
+    AudioListener.volume = PlayerPrefs.GetFloat("VolumenGeneral", 1f);
+
+    Menu_backgroundSource.volume = PlayerPrefs.GetFloat("VolumenMusica", 1f);
+
+    Game_background.volume = PlayerPrefs.GetFloat("VolumenMusica", 1f);
+    
     DontDestroyOnLoad(gameObject);
     SceneManager.sceneLoaded += OnSceneLoaded;
 }
