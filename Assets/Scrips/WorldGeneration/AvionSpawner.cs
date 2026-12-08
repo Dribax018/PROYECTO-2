@@ -50,6 +50,7 @@ public class AvionSpawner : MonoBehaviour
         Vector3 posicion = new Vector3(jugador.position.x,jugador.position.y + altura,jugador.position.z - distanciaDetras);
 
         GameObject avion = Instantiate(prefabAvion,posicion,Quaternion.Euler(rotacionAvion));
+        Sound_man.playSound(SoundType.avion);
 
         StartCoroutine(MoverAvion(avion));
     }
