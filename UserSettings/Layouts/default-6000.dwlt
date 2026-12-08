@@ -1258,7 +1258,7 @@ MonoBehaviour:
   m_Position:
     m_Target: {x: 16.272354, y: 1.9013829, z: -23.149387}
     speed: 2
-    m_Value: {x: 923.9723, y: 277.899, z: 361.32877}
+    m_Value: {x: 834.4793, y: 313.14798, z: 298.4651}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1306,15 +1306,11 @@ MonoBehaviour:
   m_Rotation:
     m_Target: {x: 0.0876906, y: 0.30084783, z: -0.027782625, w: 0.94931895}
     speed: 2
-    m_Value: {x: -0.14403757, y: -0.03146256, z: 0.004608489, w: -0.98910314}
+    m_Value: {x: -0.2584131, y: -0.040845424, z: 0.010964413, w: -0.9651512}
   m_Size:
-<<<<<<< Updated upstream
     m_Target: 17.428362
-=======
-    m_Target: 803.78674
->>>>>>> Stashed changes
     speed: 2
-    m_Value: 656.6828
+    m_Value: 1136.4479
   m_Ortho:
     m_Target: 0
     speed: 2
