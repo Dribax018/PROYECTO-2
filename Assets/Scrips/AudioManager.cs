@@ -1,3 +1,46 @@
+//using Unity.VisualScripting;
+//using UnityEngine;
+//using UnityEngine.SceneManagement;
+
+//public class AudioManager : MonoBehaviour
+//{
+//    public AudioSource Menu_backgroundSource;
+//    public AudioSource Game_background;
+
+//    public AudioClip menu_musica;
+//    public AudioClip game_musica;
+//    public static AudioManager Instance;
+
+//    private void Start()
+//    {
+//        Scene scene = SceneManager.GetActiveScene();
+
+//        if (scene.name == "MENU_IINICIAL" ||
+//            scene.name == "OPCIONES_IINICIAL" ||
+//            scene.name == "CREDITOS_IINICIAL")
+//        {
+//            //Menu_backgroundSource.Play();
+//            Game_background.Stop();
+//            AudioSource menu_musica = Menu_backgroundSource;
+//            menu_musica.loop = true;
+//            menu_musica.Play();
+//        }
+//    }
+//        public void StartMusicGame()
+//        {
+//        Game_background.Play();
+//        Menu_backgroundSource.Stop();
+//        AudioSource game_musica = Game_background;
+//        game_musica.loop = true;
+//        game_musica.Play();
+//         }
+//    private void Awake()
+//    {
+//        Instance = this;
+//        DontDestroyOnLoad(gameObject);
+//    }
+//}
+
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -13,31 +56,51 @@ public class AudioManager : MonoBehaviour
 
     private void Start()
     {
+        CambiarMusica();
+    }
+
+    private void Awake()
+    {
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        CambiarMusica();
+    }
+
+    private void CambiarMusica()
+    {
         Scene scene = SceneManager.GetActiveScene();
 
         if (scene.name == "MENU_IINICIAL" ||
             scene.name == "OPCIONES_IINICIAL" ||
             scene.name == "CREDITOS_IINICIAL")
         {
-            Menu_backgroundSource.Play();
             Game_background.Stop();
-            AudioSource menu_musica = Menu_backgroundSource;
-            menu_musica.loop = true;
-            menu_musica.Play();
+
+            Menu_backgroundSource.loop = true;
+
+            if (!Menu_backgroundSource.isPlaying)
+                Menu_backgroundSource.Play();
         }
     }
-        public void StartMusicGame()
-        {
-        Game_background.Play();
-        Menu_backgroundSource.Stop();
-        AudioSource game_musica = Game_background;
-        game_musica.loop = true;
-        game_musica.Play();
-         }
-    private void Awake()
+
+    public void StartMusicGame()
     {
-        Instance = this;
-        DontDestroyOnLoad(gameObject);
+        Menu_backgroundSource.Stop();
+
+        Game_background.loop = true;
+
+        if (!Game_background.isPlaying)
+            Game_background.Play();
+    }
+
+    private void OnDestroy()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 }
 
