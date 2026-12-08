@@ -60,11 +60,17 @@ public class AudioManager : MonoBehaviour
     }
 
     private void Awake()
+{
+    if (Instance != null && Instance != this)
     {
-        Instance = this;
-        DontDestroyOnLoad(gameObject);
-        SceneManager.sceneLoaded += OnSceneLoaded;
+        Destroy(gameObject);
+        return;
     }
+
+    Instance = this;
+    DontDestroyOnLoad(gameObject);
+    SceneManager.sceneLoaded += OnSceneLoaded;
+}
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
@@ -72,21 +78,27 @@ public class AudioManager : MonoBehaviour
     }
 
     private void CambiarMusica()
+{
+    Scene scene = SceneManager.GetActiveScene();
+
+    if (scene.name == "MENU_IINICIAL" ||
+        scene.name == "OPCIONES_IINICIAL" ||
+        scene.name == "CREDITOS_IINICIAL" ||
+        scene.name == "SONIDO_IINICIAL 2" ||
+        scene.name == "CONTROLES_IINICIAL 1")
     {
-        Scene scene = SceneManager.GetActiveScene();
+        Game_background.Stop();
 
-        if (scene.name == "MENU_IINICIAL" ||
-            scene.name == "OPCIONES_IINICIAL" ||
-            scene.name == "CREDITOS_IINICIAL")
-        {
-            Game_background.Stop();
+        Menu_backgroundSource.loop = true;
 
-            Menu_backgroundSource.loop = true;
-
-            if (!Menu_backgroundSource.isPlaying)
-                Menu_backgroundSource.Play();
-        }
+        if (!Menu_backgroundSource.isPlaying)
+            Menu_backgroundSource.Play();
     }
+    else
+    {
+        StartMusicGame();
+    }
+}
 
     public void StartMusicGame()
     {
